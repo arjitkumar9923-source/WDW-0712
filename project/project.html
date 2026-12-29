@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header id="top">
+    <h1>TechFest <sup>2027</sup></h1>
+    <p>Two days of <strong>code</strong>, <em>design</em> and <mark>ideas</mark>.</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <span class="badge">New</span>
+      <h2>About the fest</h2>
+      <p>TechFest is a <b>student-run</b> festival. <i>Everyone is welcome.</i>
+         <u>Entry pass required.</u></p>
+      <p>Early fee: <s>&#8377;300</s> &#8377;199. Drink plenty of H<sub>2</sub>O.</p>
+      <p>Hosted by the <abbr title="Computer Science and Engineering">CSE</abbr> department &hearts;</p>
+      <p class="note" style="font-style: italic;">Winners &amp; runners-up get prizes &copy; &reg; &trade;</p>
+
+      <h3>What you need</h3>
+      <ul>
+        <li>College ID</li>
+        <li>Laptop
+          <ul><li>Charger</li><li>VS Code</li></ul>
+        </li>
+      </ul>
+      <h3>How to join</h3>
+      <ol>
+        <li>Pick an event</li>
+        <li>Fill in the form</li>
+        <li>Show your ID at the gate</li>
+      </ol>
+      <h3>Words to know</h3>
+      <dl>
+        <dt>Hackathon</dt><dd>Build a project in a fixed time.</dd>
+        <dt>Treasure hunt</dt><dd>Solve clues to reach the finish.</dd>
+      </dl>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/code/600/400" alt="Hackathon event">
+          <h3>Hackathon</h3><p>Teams of up to 4.</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/web/600/400" alt="Web design event">
+          <h3>Web design</h3><p>HTML and CSS only.</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/quiz/600/400" alt="Tech quiz event">
+          <h3>Tech quiz</h3><p>Pairs compete.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Schedule</h2>
+      <div class="scroll">
+        <table>
+          <caption>Two-day timetable</caption>
+          <tr><th>Day</th><th>10:00</th><th>12:00</th><th>2:00</th></tr>
+          <tr><th>Friday</th><td>Opening</td><td rowspan="2">Lunch</td><td>Hackathon</td></tr>
+          <tr><th>Saturday</th><td>Quiz</td>
+            <td>
+              <table>
+                <tr><th>Batch</th><th>Lab</th></tr>
+                <tr><td>A</td><td>Lab 1</td></tr>
+                <tr><td>B</td><td>Lab 2</td></tr>
+              </table>
+            </td>
+          </tr>
+          <tr><th>Sunday</th><td colspan="3">Prize distribution</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="media">
+        <video controls aria-label="Sample video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">Your browser does not support video.</video>
+        <iframe src="https://www.youtube.com/embed/Mzw2ttJD2qQ" title="Fest video" allowfullscreen></iframe>
+      </div>
+      <p>Fest sound:</p>
+      <audio controls src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3">Your browser does not support audio.</audio>
+    </section>
+
+    <section id="register">
+      <h2>Register</h2>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" minlength="6" required>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits" required>
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="17" max="30">
+          <label for="date">Arrival date</label>
+          <input type="date" id="date" name="date">
+          <label for="event">Event</label>
+          <select id="event" name="event" required>
+            <option value="">Choose an event</option>
+            <option>Hackathon</option>
+            <option>Web design</option>
+            <option>Tech quiz</option>
+          </select>
+          <p>Year:
+            <label><input type="radio" name="year" value="1"> First</label>
+            <label><input type="radio" name="year" value="2"> Second</label>
+          </p>
+          <p>Interests:
+            <label><input type="checkbox" name="interest" value="code"> Coding</label>
+            <label><input type="checkbox" name="interest" value="design"> Design</label>
+          </p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Anything we should know?"></textarea>
+          <button type="submit">Register</button>
+          <button type="reset">Clear form</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="mailto:techfest@example.com">Email us</a> |
+      <a href="https://github.com/arjitkumar9923-source/WDW-0712" target="_blank">My experiments</a> |
+      <a href="#top">Back to top</a>
+    </p>
+    <hr>
+    <p>Arjit Kumar<br>CSE4</p>
+  </footer>
+</body>
+</html>
