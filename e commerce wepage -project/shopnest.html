@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>ShopNest</h1>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#prices">Price List</a>
+      <a href="#order">Order</a>
+    </nav>
+  </header>
+
+  <h2>Categories</h2>
+  <ul>
+    <li>Personal Care
+      <ul>
+        <li>Shampoo</li>
+        <li>Soap</li>
+        <li>Body Lotion</li>
+      </ul>
+    </li>
+    <li>Fashion
+      <ul>
+        <li>T-Shirt</li>
+        <li>Jeans</li>
+        <li>Shoes</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="products">Products</h2>
+  <div class="products">
+    <div class="product">
+      <img src="shampoo.jpg" alt="Shampoo">
+      <h3>Shampoo</h3>
+      <p>&#8377;199</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="tshirt.jpg" alt="T-Shirt">
+      <h3>T-Shirt</h3>
+      <p>&#8377;399</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="jeans.jpg" alt="Jeans">
+      <h3>Jeans</h3>
+      <p>&#8377;999</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="soap.jpg" alt="Soap">
+      <h3>Soap</h3>
+      <p>&#8377;49</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="shoes.jpg" alt="Shoes">
+      <h3>Shoes</h3>
+      <p>&#8377;1299</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="lotion.jpg" alt="Body Lotion">
+      <h3>Body Lotion</h3>
+      <p>&#8377;249</p>
+      <a href="#order" class="buy">Buy Now</a>
+    </div>
+  </div>
+
+  <h2>How to Order</h2>
+  <ol>
+    <li>Choose a product</li>
+    <li>Fill in the form</li>
+    <li>Click Place Order</li>
+  </ol>
+
+  <h2 id="prices">Price List</h2>
+  <table>
+    <tr><th>Product</th><th>Price</th></tr>
+    <tr><td>Shampoo</td><td>&#8377;199</td></tr>
+    <tr><td>T-Shirt</td><td>&#8377;399</td></tr>
+    <tr><td>Jeans</td><td>&#8377;999</td></tr>
+    <tr><td>Soap</td><td>&#8377;49</td></tr>
+    <tr><td>Shoes</td><td>&#8377;1299</td></tr>
+    <tr><td>Body Lotion</td><td>&#8377;249</td></tr>
+  </table>
+
+  <h2 id="order">Order Form</h2>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" required>
+
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" required>
+
+    <label for="item">Product</label>
+    <select id="item">
+      <option>Shampoo</option>
+      <option>T-Shirt</option>
+      <option>Jeans</option>
+      <option>Soap</option>
+      <option>Shoes</option>
+      <option>Body Lotion</option>
+    </select>
+
+    <label for="address">Address</label>
+    <textarea id="address" rows="3" required></textarea>
+
+    <button type="submit">Place Order</button>
+    <button type="reset">Clear</button>
+  </form>
+
+  <footer>
+    <p>&copy; 2026 ShopNest</p>
+  </footer>
+
+</body>
+</html>

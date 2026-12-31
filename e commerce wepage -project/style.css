@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #eaeded;
+}
+header {
+  background-color: #1f3b4d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  margin: 10px;
+}
+h2, ul, ol {
+  margin-left: 20px;
+}
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.product {
+  background-color: white;
+  width: 200px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+}
+.product img {
+  width: 200px;
+  height: 240px;
+  object-fit: contain;
+}
+.buy, button {
+  display: inline-block;
+  background-color: #ffc93c;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+table {
+  margin: 0 20px;
+  border-collapse: collapse;
+  background-color: white;
+}
+th, td {
+  border: 1px solid black;
+  padding: 8px 25px;
+}
+form {
+  margin: 0 20px;
+  max-width: 350px;
+}
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+footer {
+  background-color: #1f3b4d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
